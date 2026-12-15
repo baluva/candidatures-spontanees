@@ -212,19 +212,22 @@ def build_letter(company, title, desc=""):
     if title and offer_kind(title) == "stage":
         intro = (
             f"Je vous écris pour l'offre {title} chez {c}. Je suis en M1 Mastère Expert en IA à Ynov "
-            "Aix-en-Provence et je cherche un stage où travailler sur de vrais sujets data et IA. "
+            "Aix-en-Provence, après un Bachelor validé par le titre RNCP de niveau 6 (Bac+3) Concepteur "
+            "Développeur d'Applications Numériques, et je cherche un stage où travailler sur de vrais sujets data et IA. "
             "Je suis disponible tout de suite."
         )
     elif title:
         intro = (
             f"Je vous écris pour le poste {title} chez {c}. Je suis en M1 Mastère Expert en IA à Ynov "
-            "Aix-en-Provence et je cherche une alternance en rythme deux semaines en entreprise, une semaine "
+            "Aix-en-Provence, après un Bachelor validé par le titre RNCP de niveau 6 (Bac+3) Concepteur "
+            "Développeur d'Applications Numériques, et je cherche une alternance en rythme deux semaines en entreprise, une semaine "
             "à l'école. Je suis disponible tout de suite."
         )
     else:
         intro = (
             f"Je me permets de vous adresser une candidature spontanée pour une alternance chez {c}. "
-            "Je suis en M1 Mastère Expert en IA à Ynov Aix-en-Provence "
+            "Je suis en M1 Mastère Expert en IA à Ynov Aix-en-Provence, diplômé Bac+3 (titre RNCP "
+            "niveau 6 Concepteur Développeur d'Applications Numériques), "
             "et je cherche une entreprise où mettre la data au service de vrais projets, en rythme deux "
             "semaines en entreprise, une semaine à l'école. Je suis disponible tout de suite, et même sans "
             "offre publiée je serais content d'en discuter."
@@ -324,7 +327,7 @@ def render_html(profile, company, title, letter, logo=None, city=None, desc=""):
     <div>{e(profile.get('address', profile['city']))}</div>
     <div><a href="mailto:{e(profile['email'])}">{e(profile['email'])}</a></div>
     <div><a href="https://github.com/baluva">github.com/baluva</a>&nbsp; | &nbsp;<a href="https://baluva.github.io/portfolio/">baluva.github.io/portfolio</a></div>
-    <div class="studies">Étudiant M1 Mastère Expert en IA, Ynov Campus</div>
+    <div class="studies">Étudiant M1 Mastère Expert en IA, Ynov Campus<br>Titre RNCP niveau 6 (Bac+3) obtenu</div>
   </div>
   <div class="to">
     {logo_img}
